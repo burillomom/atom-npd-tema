@@ -101,9 +101,10 @@
     <div class="intro__title">
       <div class="intro__title-top">
         <?php $fauVer = @filemtime(sfConfig::get('sf_plugins_dir').'/arNpdFauPlugin/images/logo-fau.svg') ?: 2; ?>
+        <?php $npdVer = @filemtime(sfConfig::get('sf_plugins_dir').'/arNpdFauPlugin/images/logo-npd-full.svg') ?: 2; ?>
         <div class="npd-hero-logos">
-          <img class="hero-logo hero-logo-npd logo-light" src="/plugins/arNpdFauPlugin/images/logo-npd-full.png" alt="NPD — Núcleo de Pesquisa e Documentação">
-          <img class="hero-logo hero-logo-npd logo-dark" src="/plugins/arNpdFauPlugin/images/logo-npd-full-dark.png" alt="NPD — Núcleo de Pesquisa e Documentação">
+          <img class="hero-logo hero-logo-npd logo-light" src="/plugins/arNpdFauPlugin/images/logo-npd-full.svg?v=<?php echo $npdVer; ?>" alt="NPD — Núcleo de Pesquisa e Documentação">
+          <img class="hero-logo hero-logo-npd logo-dark" src="/plugins/arNpdFauPlugin/images/logo-npd-full-dark.svg?v=<?php echo $npdVer; ?>" alt="NPD — Núcleo de Pesquisa e Documentação">
           <span class="hero-logos-sep" aria-hidden="true"></span>
           <a class="hero-logo-link" href="https://fau.ufrj.br/" target="_blank" rel="noopener noreferrer" title="FAU UFRJ — Faculdade de Arquitetura e Urbanismo">
             <img class="hero-logo hero-logo-fau logo-light" src="/plugins/arNpdFauPlugin/images/logo-fau.svg?v=<?php echo $fauVer; ?>" alt="FAU UFRJ — Faculdade de Arquitetura e Urbanismo">
@@ -134,7 +135,7 @@
 
   <section id="fonds" aria-labelledby="fonds-title">
     <h2 id="fonds-title" class="section-title">
-      <?php echo __('Fundos'); ?>
+      <?php echo __('Fundos e coleções'); ?>
     </h2>
 
     <div class="toolbar">
