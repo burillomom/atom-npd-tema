@@ -171,7 +171,7 @@
     grid.hidden = state.view !== "grid";
 
     var visible = state.view === "shelf" ? renderShelf() : renderGrid(animate);
-    if (countEl) countEl.textContent = visible + (visible === 1 ? " fundo" : " fundos");
+    if (countEl) countEl.textContent = visible + (visible === 1 ? " fundo ou coleção" : " fundos e coleções");
     if (emptyEl) emptyEl.hidden = visible !== 0;
   }
 
