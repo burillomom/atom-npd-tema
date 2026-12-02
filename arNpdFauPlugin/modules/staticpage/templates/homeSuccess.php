@@ -147,10 +147,6 @@
 
       <div class="toolbar__right">
         <span id="fonds-count" class="count"><?php echo count($fondsData); ?></span>
-        <div class="text-toggle" role="group" aria-label="<?php echo __('Ordenação'); ?>">
-          <button data-sort="alpha" aria-pressed="true" type="button"><?php echo __('A–Z'); ?></button>
-          <button data-sort="date" aria-pressed="false" type="button"><?php echo __('Data'); ?></button>
-        </div>
         <div class="text-toggle" role="group" aria-label="<?php echo __('Visualização'); ?>">
           <button data-view="shelf" aria-pressed="true" type="button"><?php echo __('Prateleira'); ?></button>
           <button data-view="grid" aria-pressed="false" type="button"><?php echo __('Grade'); ?></button>

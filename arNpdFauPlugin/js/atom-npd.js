@@ -84,22 +84,16 @@
     return Math.max(3, Math.floor((w - 240) / 128));
   }
 
-  var state = { sort: "alpha", view: "shelf", query: "", order: [] };
+  var state = { view: "shelf", query: "", order: [] };
 
   function computeOrder() {
     var n = boxes.length;
     var indices = [];
     for (var i = 0; i < n; i++) indices.push(i);
 
-    if (state.sort === "date") {
-      indices.sort(function (ia, ib) {
-        return (parseInt(boxes[ia].dataset.start, 10) || 9999) - (parseInt(boxes[ib].dataset.start, 10) || 9999);
-      });
-    } else {
-      indices.sort(function (ia, ib) {
-        return (boxes[ia].dataset.title || "").localeCompare(boxes[ib].dataset.title || "", "pt");
-      });
-    }
+    indices.sort(function (ia, ib) {
+      return (boxes[ia].dataset.title || "").localeCompare(boxes[ib].dataset.title || "", "pt");
+    });
     state.order = indices;
   }
 
@@ -188,17 +182,6 @@
           }, 120);
         }
       }
-    });
-  });
-
-  document.querySelectorAll("[data-sort]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      state.sort = btn.dataset.sort;
-      document.querySelectorAll("[data-sort]").forEach(function (b) {
-        b.setAttribute("aria-pressed", String(b === btn));
-      });
-      computeOrder();
-      render(true);
     });
   });
 
