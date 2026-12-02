@@ -208,6 +208,13 @@ a:hover {
     justify-content: space-between;
     gap: 14px;
   }
+  /* contador em linha própria: o texto não cabe ao lado dos botões */
+  .npd-home .toolbar .toolbar__right {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+  .npd-home .toolbar .count { flex: 0 0 100%; }
+  .npd-home .text-toggle button { white-space: nowrap; }
 }
 
 /* ---------- Top bar nativa do AtoM (#top-bar) ---------- */
