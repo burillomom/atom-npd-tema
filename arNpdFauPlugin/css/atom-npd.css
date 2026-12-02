@@ -613,8 +613,7 @@ article.search-result .text-primary,
   color: var(--grey) !important;
 }
 
-/* Logo da entidade custodiadora: vertical, sem moldura */
-.npd-repository-logo { max-width: 120px !important; }
+/* Logo da entidade custodiadora: sem moldura */
 .npd-repository-logo .logo-dark { display: none; }
 [data-theme="dark"] .npd-repository-logo .logo-light { display: none; }
 [data-theme="dark"] .npd-repository-logo .logo-dark { display: inline; }
