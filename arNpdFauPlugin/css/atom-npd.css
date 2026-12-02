@@ -614,9 +614,10 @@ article.search-result .text-primary,
 }
 
 /* Logo da entidade custodiadora: sem moldura */
-.npd-repository-logo .logo-dark { display: none; }
-[data-theme="dark"] .npd-repository-logo .logo-light { display: none; }
-[data-theme="dark"] .npd-repository-logo .logo-dark { display: inline; }
+.npd-repo-logo.logo-dark { display: none; }
+[data-theme="dark"] .npd-repo-logo.logo-light { display: none; }
+[data-theme="dark"] .npd-repo-logo.logo-dark { display: inline; }
+.npd-repo-logo.card-img-top { padding: 24px 16px; }
 
 article.search-result .img-thumbnail,
 .img-thumbnail {
