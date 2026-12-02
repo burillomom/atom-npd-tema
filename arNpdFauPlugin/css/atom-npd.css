@@ -292,6 +292,9 @@ header#top-bar,
   display: inline-block;
   filter: none !important;
 }
+#top-bar .navbar-brand .npd-brand-logo.logo-dark { display: none; }
+[data-theme="dark"] #top-bar .navbar-brand .npd-brand-logo.logo-light { display: none; }
+[data-theme="dark"] #top-bar .navbar-brand .npd-brand-logo.logo-dark { display: inline-block; }
 
 #top-bar .navbar-toggler {
   border-color: var(--hair);

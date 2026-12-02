@@ -23,7 +23,9 @@
 <header id="top-bar" class="navbar navbar-expand-lg d-print-none" role="navigation" aria-label="<?php echo __('Main navigation'); ?>">
   <div class="container-xxl npd-bar-inner">
     <a class="navbar-brand d-flex align-items-center py-0 me-2 me-lg-4" href="<?php echo url_for('@homepage'); ?>" title="<?php echo __('NPD · FAU UFRJ'); ?>" rel="home">
-      <img src="/plugins/arNpdFauPlugin/images/logo-npd.png" alt="<?php echo __('NPD · FAU UFRJ'); ?>" class="npd-brand-logo">
+      <?php $brandVer = @filemtime(sfConfig::get('sf_plugins_dir').'/arNpdFauPlugin/images/logo-npd.png') ?: 2; ?>
+      <img src="/plugins/arNpdFauPlugin/images/logo-npd.png?v=<?php echo $brandVer; ?>" alt="<?php echo __('NPD · FAU UFRJ'); ?>" class="npd-brand-logo logo-light">
+      <img src="/plugins/arNpdFauPlugin/images/logo-npd-dark.png?v=<?php echo $brandVer; ?>" alt="<?php echo __('NPD · FAU UFRJ'); ?>" class="npd-brand-logo logo-dark">
     </a>
 
     <div class="npd-search-center">
